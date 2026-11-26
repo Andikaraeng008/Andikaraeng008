@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hey, I'm Andi Karaeng ID 👋
 
-<!--
-**Andikaraeng008/Andikaraeng008** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tinkering with code, testing ideas, and jumping into **make.fun** tasks from Indonesia 🇮🇩. I enjoy building practical scripts, experimenting with tools, and learning fast by shipping.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ What I Tinker With
+- **Languages & Scripting:** Python, Shell / CLI
+- **Workflow & Experiments:** Git, GitHub, quick automation, and problem-solving sprints
+
+---
+
+### 📌 Highlights & Repos
+- **[`newscript`](https://github.com/Andikaraeng008/newscript)** — Python script experiments and utilities.
+- **[`newscrip`](https://github.com/Andikaraeng008/newscrip)** — Extra scripts and code explorations.
+- **make.fun Tasks & Bounties** — Exploring creative, coding, and analytical challenges across different formats.
+
+---
+
+### 🌱 Right Now
+- Sharpening speed, clarity, and structure while experimenting with new ideas and tasks.
